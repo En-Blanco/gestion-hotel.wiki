@@ -7,4 +7,4 @@ Welcome to the gestion-hotel wiki!
 - Marysol Ranieri — **Marysol-web**
 - Pablo Emiliano Gatica — **gatica489**
 - Agustina Molina — **agus-molina**
-- Javier Alexis Gonzalez
+- Javier Alexis Gonzalez - **Javier4286**
