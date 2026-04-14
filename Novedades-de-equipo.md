@@ -1,8 +1,10 @@
 Welcome to the gestion-hotel wiki!
 
-Christian José Murua Ayosa- cristianmurua18
-Mariano Ivan Battista- Mariano-Battista
-Marysol Ranieri- Marysol-web
-Pablo Emiliano Gatica- gatica489
-Agustina Molina- agus-molina
-Javier Alexis Gonzalez- 
+## Integrantes
+
+- Christian José Murua Ayosa — **cristianmurua18**
+- Mariano Ivan Battista — **Mariano-Battista**
+- Marysol Ranieri — **Marysol-web**
+- Pablo Emiliano Gatica — **gatica489**
+- Agustina Molina — **agus-molina**
+- Javier Alexis Gonzalez
