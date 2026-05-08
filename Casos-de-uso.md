@@ -1,1 +1,1 @@
-Casos de uso[(https://docs.google.com/document/d/1wwOwvrzc0cxjG_8WfkeKhfFRwZgcgUck/edit)]
+[Casos de uso](https://drive.google.com/drive/folders/1F6lqH1tusq8s9NdkxpjeezZi6FBi2IA2?hl=es-419)
