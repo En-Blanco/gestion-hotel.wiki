@@ -1,1 +1,1 @@
-Link Google Drive https://drive.google.com/drive/folders/1F6lqH1tusq8s9NdkxpjeezZi6FBi2IA2?usp=sharing
+[[text](url)](https://docs.google.com/document/d/1fvVOEDqXC0PLEOENdKnpBCWhoFuuf-ut/edit)
