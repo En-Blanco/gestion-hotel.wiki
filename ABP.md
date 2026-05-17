@@ -1,1 +1,1 @@
-[ABP Gestion de Hotel](https://drive.google.com/drive/folders/1F6lqH1tusq8s9NdkxpjeezZi6FBi2IA2?hl=es-419)
+[ABP Gestion de Hotel](https://docs.google.com/document/d/1fvVOEDqXC0PLEOENdKnpBCWhoFuuf-ut/edit?usp=drive_link&ouid=109016524671679456987&rtpof=true&sd=true)
