@@ -1,0 +1,1 @@
+[Modelo de Secuencia](https://docs.google.com/document/d/1PqK_x3jcoelUgBUNDcNQNeHTIS3H6TJy/edit?usp=drive_link&ouid=108130845476158074405&rtpof=true&sd=true)
