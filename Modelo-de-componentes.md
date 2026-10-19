@@ -1,1 +1,1 @@
-https://drive.google.com/drive/folders/1aDds9Q_kMydSwaHSyN1qa8B9bRIqQ8Y-
+https://docs.google.com/document/d/1AK_akzbbEFXkg8WxVbusXDBewiMnzMt7I59whKwlZN4/edit?tab=t.0
